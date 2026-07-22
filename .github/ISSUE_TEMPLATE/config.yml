@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: XAIver Discussions
+    url: https://github.com/xavier-xiao7/xaiver/discussions
+    about: Ask questions, share ideas, and discuss use cases.
+  - name: Security contact
+    url: https://www.ratmouse.tech/
+    about: Report vulnerabilities and sensitive issues privately.
+  - name: Open XAIver
+    url: https://app.xaiver.site
+    about: Visit the live product.

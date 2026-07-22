@@ -1,0 +1,58 @@
+name: Bug report
+description: Report a reproducible problem without private data
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。请删除密码、Token、邮箱、完整对话、私人文件和本地绝对路径。安全问题请不要在这里提交。
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Login or registration
+        - Chat conversation
+        - Work conversation
+        - Upload or download
+        - Offline queue or status
+        - Quota or approval
+        - Administrator console
+        - Other public behavior
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: Provide a minimal sequence with all sensitive information removed.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+    validations:
+      required: true
+  - type: input
+    id: time
+    attributes:
+      label: Approximate time
+      description: Include your time zone so maintainers can correlate sanitized logs.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy confirmation
+      options:
+        - label: I removed credentials, personal data, private files, full conversations, and local absolute paths.
+          required: true
+        - label: This report does not contain vulnerability details requiring private disclosure.
+          required: true
